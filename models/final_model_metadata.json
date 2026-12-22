@@ -1,0 +1,25 @@
+{
+    "project": "Customer Churn Prediction",
+    "algorithm": "Logistic Regression",
+    "features": [
+        "tenure_months",
+        "last_purchase_days_ago",
+        "support_tickets"
+    ],
+    "target": "churn",
+    "class_weight": "balanced",
+    "threshold": 0.39409293712128235,
+    "cross_validation_folds": 5,
+    "training_records": 200000,
+    "random_state": 42,
+    "model_file": "final_churn_pipeline.joblib",
+    "environment": {
+        "python": "3.14.4",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "scikit_learn": "1.10.0",
+        "joblib": "1.6.0",
+        "streamlit": "1.69.0"
+    }
+}

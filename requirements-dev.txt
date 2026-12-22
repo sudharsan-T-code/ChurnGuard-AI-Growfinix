@@ -1,0 +1,7 @@
+-r requirements.txt
+xgboost==3.5.0
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+ipykernel==7.4.0

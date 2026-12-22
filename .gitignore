@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+.antigravity/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Publish only the final model
+/models/*
+!/models/final_churn_pipeline.joblib
+!/models/final_model_metadata.json
+
+# Superseded results
+/results/final_test_metrics.csv
+/results/final_test_metrics.json
+/results/test_predictions.csv
+/results/final_oof_predictions.csv
+/results/threshold_comparison.csv
+/results/validation_threshold.json
+/results/feature_importance.csv
+/results/figures/feature_importance.png
+/results/figures/confusion_matrix_best_model.png
+
+# Operating system
+.DS_Store
+Thumbs.db

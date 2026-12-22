@@ -1,0 +1,23 @@
+{
+    "model": "Logistic Regression",
+    "features": [
+        "tenure_months",
+        "last_purchase_days_ago",
+        "support_tickets"
+    ],
+    "class_weight": "balanced",
+    "cross_validation": "StratifiedKFold",
+    "folds": 5,
+    "random_state": 42,
+    "default_threshold_metrics": {
+        "accuracy": 0.6282,
+        "precision": 0.5003569183562578,
+        "recall": 0.6309941284748815,
+        "f1_score": 0.5581331780421426,
+        "balanced_accuracy": 0.6287690255667073,
+        "roc_auc": 0.6798330817287914,
+        "average_precision": 0.536493188880907
+    },
+    "optimized_threshold": 0.39409293712128235,
+    "optimized_oof_f1": 0.5834984865531543
+}
